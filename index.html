@@ -40,6 +40,16 @@
       <section id="home-view" tabindex="0" aria-label="World map" aria-describedby="home-map-help">
         <div id="home-map-stage">
           <img id="start-map-image" src="assets/img/homemap.png" alt="World map of Great Bear Island. Choose a labelled region below." usemap="#map-links" draggable="false" />
+          <svg id="home-map-pins" viewBox="0 0 4017 2048" preserveAspectRatio="none" aria-hidden="true">
+            <path class="sea-route" d="M3648 1522 C3690 1512 3730 1490 3780 1474" />
+            <g class="fulmar-pin" transform="translate(3845 1462)">
+              <path d="M-62 4h124l-20 26h-86z" />
+              <path d="M-30 4v-22h40v22zM-22 -12h10v8h-10zM-2 -12h8v8h-8z" />
+              <path d="M18 4v-34h8v34z" />
+              <path d="M10 -18h16v6h-16z" />
+            </g>
+            <text class="fulmar-label" x="3845" y="1530" text-anchor="middle">PORT REMNANT</text>
+          </svg>
           <div id="home-map-hotspots" aria-hidden="true"></div>
           <div id="home-player-markers" aria-hidden="true"></div>
         </div>
@@ -67,6 +77,7 @@
           <area alt="Zone of Contamination" href="#map=zone-of-contamination" coords="814,1176,1093,1269" shape="rect" data-map="zone-of-contamination" />
           <area alt="Transition Cave" href="#map=transition-cave" coords="610,1060,780,1140" shape="rect" data-map="transition-cave" />
           <area alt="Langston Mine" href="#map=langston-mine" coords="910,1035,1025,1100" shape="rect" data-map="langston-mine" />
+          <area alt="Port Remnant (Fulmar boat from Desolation Point)" href="#map=port-remnant" coords="3735,1400,3960,1545" shape="rect" data-map="port-remnant" />
         </map>
       </section>
       <p id="home-map-help" class="visually-hidden">Drag to pan the world map. Use the mouse wheel or pinch to zoom. Press plus or minus to zoom, zero to reset, and arrow keys to pan.</p>

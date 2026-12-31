@@ -42,7 +42,11 @@ main, #home-view, #map-view, #map-viewport { width: 100%; height: var(--app-heig
 #home-view.is-dragging { cursor: grabbing; }
 #home-map-stage { position: relative; transform-origin: center; }
 #start-map-image { display: block; width: auto; height: auto; max-width: none; max-height: none; transform-origin: center; user-select: none; pointer-events: none; -webkit-user-drag: none; }
-#home-map-hotspots, #home-player-markers { position: absolute; inset: 0; pointer-events: none; }
+#home-map-hotspots, #home-player-markers, #home-map-pins { position: absolute; inset: 0; pointer-events: none; }
+#home-map-pins { width: 100%; height: 100%; overflow: visible; }
+#home-map-pins .sea-route { fill: none; stroke: #2b2a25; stroke-width: 4; stroke-dasharray: 3 11; stroke-linecap: round; }
+#home-map-pins .fulmar-pin { fill: #2b2a25; }
+#home-map-pins .fulmar-label { fill: #2b2a25; font: 700 26px/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 2px; }
 .home-map-hotspot { position: absolute; border-radius: 5px; animation: home-map-aura 2s ease-in-out infinite; }
 #home-player-markers { z-index: 1; }
 .home-player-marker { position: absolute; width: 1.4rem; height: 2.1rem; filter: drop-shadow(0 2px 2px rgb(0 0 0 / .65)); transform: translate(-50%, -100%); }
