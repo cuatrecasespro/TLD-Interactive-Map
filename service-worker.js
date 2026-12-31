@@ -1,4 +1,4 @@
-const CACHE_NAME = "tld-map-v19";
+const CACHE_NAME = "tld-map-v20";
 const APP_SHELL = [
   "./",
   "./index.html",
