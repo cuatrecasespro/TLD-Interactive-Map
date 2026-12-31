@@ -22,7 +22,7 @@ function normalizeMapName(name) {
     .toLowerCase()
     .replace(/\s+/g, '-')
     .replace(/-v\d+(\.\d+)*$/, '')
-    .replace(/^\|dlc\|-/i, '')
+    .replace(/^\|[a-z0-9]+\|-/i, '') // DLC tags: |dlc|, |tftft|, |ir|...
     .replace(/-map$/i, '')
     .replace(/'/g, '')
     .replace(/-+/g, '-')
